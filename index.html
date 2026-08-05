@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>B&S Hair Club – Ana Sayfa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: Inter, system-ui, sans-serif;
+        background-color: #000;
+        color: #fff;
+      }
+      .hero-glow::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(circle at center, rgba(255, 215, 0, 0.12), transparent 50%);
+        pointer-events: none;
+      }
+      .glass-panel {
+        background: rgba(255,255,255,.06);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+      }
+      .fade-up {
+        opacity: 0;
+        transform: translateY(24px);
+        transition: opacity .7s ease, transform .7s ease;
+      }
+      .fade-up.show {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    </style>
+  </head>
+  <body class="overflow-x-hidden">
+    <div class="fixed inset-0 pointer-events-none bg-[radial-gradient(circle_at_top,_rgba(255,255,255,.08),_transparent_30%)]"></div>
+     <header class="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-black/20 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+        
+        <!-- SOL TARAFTAKİ LOGO VE İSTENEN YAZI -->
+        <a href="#hero" class="flex items-center gap-3 transition duration-300 hover:opacity-90">
+            <img src="logo.jpeg" alt="BS Hair Club Logo" class="h-12 w-auto object-contain">
+            <span class="text-lg font-semibold tracking-[0.2em] uppercase text-white">HAİR CLUB</span>
+        </a>
+
+        <!-- SAĞ TARAFTAKİ MENÜ (FAZLA YAZI YOK) -->
+        <nav class="hidden items-center gap-6 text-sm text-white md:flex">
+    <a href="#hero" class="hover:text-gold">Ana Sayfa</a>
+    <a href="#hizmetler" class="hover:text-gold">Hizmetlerimiz</a>
+    <a href="#galeri" class="hover:text-gold">Galeri</a>
+    <a href="#yorumlar" class="hover:text-gold">Yorumlar</a>
+    <a href="https://maps.google.com/?q=40.768517,30.377180" target="_blank" class="hover:text-gold">Konum</a>
+</nav>
+
+    </div>
+</header>
+    <aside id="mobileMenu" class="fixed right-0 top-0 z-50 h-full w-full max-w-xs transform bg-black/95 px-6 py-8 text-white transition-transform duration-300 ease-out md:hidden translate-x-full">
+      <button id="closeMenu" class="mb-10 inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/10">
+        X
+      </button>
+      <nav class="flex flex-col gap-6 text-lg">
+        <a href="#hero" class="hover:text-gold">Ana Sayfa</a>
+        <a href="#hizmetler" class="hover:text-gold">Hizmetlerimiz</a>
+        <a href="#galeri" class="hover:text-gold">Galeri</a>
+        <a href="#yorumlar" class="hover:text-gold">Yorumlar</a>
+        <a href="#instagram" class="hover:text-gold">Instagram</a>
+        <!-- Mobil Menü WhatsApp Linki -->
+        <a href="https://wa.me/905434779100?text=Merhaba%2C%20B&S%20Hair%20Club%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" class="hover:text-gold">WhatsApp</a>
+        <a href="#konum" class="hover:text-gold">Konum</a>
+      </nav>
+    </aside>
+
+    <main>
+      <section id="hero" class="relative min-h-screen overflow-hidden px-6 pt-28 pb-20 text-white md:px-12">
+        <div class="hero-glow absolute inset-0"></div>
+        <div class="mx-auto flex min-h-[calc(100vh-7rem)] max-w-7xl flex-col justify-center gap-12">
+          <div class="flex flex-col gap-6 lg:max-w-2xl">
+            <span class="text-sm uppercase tracking-[0.4em] text-gray-300">B&S Hair Club</span>
+            <h1 class="text-5xl font-semibold leading-tight md:text-6xl">Stil, Detaylarda Gizlidir.</h1>
+            <p class="max-w-xl text-base text-gray-300 md:text-lg">Modern saç tasarımı, profesyonel ekip ve kişiye özel deneyim.</p>
+            <div class="flex flex-wrap gap-4">
+              <!-- Randevu Al Butonu (WhatsApp Yönlendirmeli) -->
+              <a href="https://wa.me/905434779100?text=Merhaba%2C%20B&S%20Hair%20Club%20i%C3%A7in%20randevu%20almak%20istiyorum." target="_blank" class="rounded-full bg-white px-8 py-3 text-sm font-semibold uppercase tracking-[0.15em] text-black transition hover:bg-gray-100">Randevu Al</a>
+              <a href="#hizmetler" class="rounded-full border border-white/20 px-8 py-3 text-sm uppercase tracking-[0.15em] text-white transition hover:border-white hover:bg-white/10">Hizmetleri Keşfet</a>
+            </div>
+          </div>
+          <div class="relative overflow-hidden rounded-3xl border border-white/10 bg-white/5 p-6 shadow-2xl shadow-black/20">
+            <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_rgba(255,255,255,0.06),_transparent_40%)]"></div>
+            <div class="relative grid gap-6 sm:grid-cols-2">
+              <div class="rounded-3xl border border-white/10 bg-black/70 p-6 backdrop-blur-md">
+                <p class="text-sm uppercase tracking-[0.35em] text-gray-400">Premium Saç Kesimi</p>
+                <h2 class="mt-4 text-2xl font-semibold">Kusursuz İmaj</h2>
+                <p class="mt-3 text-sm text-gray-300">Yüz tipinize özel, modern ve şık stil çözümleri.</p>
+              </div>
+              <div class="rounded-3xl border border-white/10 bg-black/70 p-6 backdrop-blur-md">
+                <p class="text-sm uppercase tracking-[0.35em] text-gray-400">Renk ve Bakım</p>
+                <h2 class="mt-4 text-2xl font-semibold">Parlayan Detaylar</h2>
+                <p class="mt-3 text-sm text-gray-300">Altın vurgu dokunuşlarla kişisel bakım deneyimi.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="hizmetler" class="mx-auto max-w-7xl px-6 py-24 md:px-12">
+        <div class="mb-12 flex flex-col gap-4 text-center">
+          <span class="text-sm uppercase tracking-[0.4em] text-gray-400">Hizmetlerimiz</span>
+          <h2 class="text-4xl font-semibold">Profesyonel bakım ve stil çözümleri</h2>
+          <p class="max-w-2xl mx-auto text-gray-300">Her müşteri için özel olarak planlanan erkek, kadın ve ekstra bakım hizmetleri.</p>
+        </div>
+        <div class="grid gap-6 md:grid-cols-3">
+          <article class="group rounded-3xl border border-white/10 bg-white/5 p-8 transition duration-300 hover:-translate-y-2 hover:bg-white/10">
+            <span class="text-sm uppercase tracking-[0.35em] text-gray-400">Erkek</span>
+            <h3 class="mt-4 text-2xl font-semibold">Kesim & Stil</h3>
+            <p class="mt-3 text-gray-300">Modern erkek saç stilleri, sakal ve cilt bakımı.</p>
+            <a href="https://wa.me/905434779100?text=Merhaba%2C%20Erkek%20Kesim%20%26%20Stil%20hizmeti%20i%C3%A7in%20randevu%20almak%20istiyorum." target="_blank" class="mt-6 inline-block text-xs font-semibold uppercase tracking-[0.15em] text-white hover:underline">Randevu Oluştur →</a>
+          </article>
+          <article class="group rounded-3xl border border-white/10 bg-white/5 p-8 transition duration-300 hover:-translate-y-2 hover:bg-white/10">
+            <span class="text-sm uppercase tracking-[0.35em] text-gray-400">Kadın</span>
+            <h3 class="mt-4 text-2xl font-semibold">Renk & Tasarım</h3>
+            <p class="mt-3 text-gray-300">Trend renk geçişleri ve saç yapınızı güçlendiren bakımlar.</p>
+            <a href="https://wa.me/905434779100?text=Merhaba%2C%20Kad%C4%B1n%20Renk%20%26%20Tasar%C4%B1m%20hizmeti%20i%C3%A7in%20randevu%20almak%20istiyorum." target="_blank" class="mt-6 inline-block text-xs font-semibold uppercase tracking-[0.15em] text-white hover:underline">Randevu Oluştur →</a>
+          </article>
+          <article class="group rounded-3xl border border-white/10 bg-white/5 p-8 transition duration-300 hover:-translate-y-2 hover:bg-white/10">
+            <span class="text-sm uppercase tracking-[0.35em] text-gray-400">Özel</span>
+            <h3 class="mt-4 text-2xl font-semibold">Kişisel Deneyim</h3>
+            <p class="mt-3 text-gray-300">Kişiye özel danışmanlık ve sakin bir butik salon deneyimi.</p>
+            <a href="https://wa.me/905434779100?text=Merhaba%2C%20K%C2%B1%C5%9F%C2%B1sel%20Deneyim%20ve%20dan%C4%B1%C5%9Fmanl%C4%B1k%20i%C3%A7in%20bilgi%20almak%20istiyorum." target="_blank" class="mt-6 inline-block text-xs font-semibold uppercase tracking-[0.15em] text-white hover:underline">Bilgi Al →</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="galeri" class="bg-[#090909] px-6 py-24 md:px-12">
+        <div class="mx-auto max-w-7xl">
+          <div class="mb-12 text-center">
+            <span class="text-sm uppercase tracking-[0.4em] text-gray-400">Galeri</span>
+            <h2 class="mt-4 text-4xl font-semibold">En iyi işlerimiz</h2>
+          </div>
+          <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <div class="aspect-[4/5] rounded-3xl bg-white/5"></div>
+            <div class="aspect-[4/5] rounded-3xl bg-white/5"></div>
+            <div class="aspect-[4/5] rounded-3xl bg-white/5"></div>
+            <div class="aspect-[4/5] rounded-3xl bg-white/5"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="yorumlar" class="mx-auto max-w-7xl px-6 py-24 md:px-12">
+        <div class="mb-12 text-center">
+          <span class="text-sm uppercase tracking-[0.4em] text-gray-400">Müşteri Yorumları</span>
+          <h2 class="mt-4 text-4xl font-semibold">Gerçek deneyimler</h2>
+        </div>
+        <div class="grid gap-6 md:grid-cols-3">
+          <article class="rounded-3xl border border-white/10 bg-white/5 p-8">
+            <p class="text-gray-300">"Salonun atmosferi ve sonuçlar tam hayallerimdeki gibiydi. Emin ellerde hissediyorsunuz."</p>
+            <span class="mt-6 block font-semibold">- Aylin</span>
+          </article>
+          <article class="rounded-3xl border border-white/10 bg-white/5 p-8">
+            <p class="text-gray-300">"Detaylara verilen önem ve profesyonellik gerçekten etkileyici. Tekrar geleceğim."</p>
+            <span class="mt-6 block font-semibold">- Can</span>
+          </article>
+          <article class="rounded-3xl border border-white/10 bg-white/5 p-8">
+            <p class="text-gray-300">"İlk adımda güven veren ekip, benim için özel bir görünüm yarattı."</p>
+            <span class="mt-6 block font-semibold">- Zeynep</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="instagram" class="bg-[#090909] px-6 py-24 md:px-12">
+        <div class="mx-auto max-w-7xl text-center">
+          <span class="text-sm uppercase tracking-[0.4em] text-gray-400">Instagram</span>
+          <h2 class="mt-4 text-4xl font-semibold">Bizi takip edin</h2>
+          <p class="mx-auto mt-4 max-w-2xl text-gray-300">Güncel stil önerileri ve salon içinden paylaşımlar için Instagram sayfamızı ziyaret edin.</p>
+          
+          <!-- Instagram Butonu -->
+          <a href="https://www.instagram.com/bs_hair_club?utm_source=qr" target="_blank" class="mt-8 mb-4 inline-flex items-center gap-2 rounded-full border border-white/20 px-8 py-3 text-sm uppercase tracking-[0.15em] text-white transition hover:bg-white/10 hover:border-white">
+            <svg class="h-5 w-5 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            @bs_hair_club
+          </a>
+
+          <div class="mt-8 grid gap-4 sm:grid-cols-3">
+            <div class="aspect-square rounded-3xl bg-white/5"></div>
+            <div class="aspect-square rounded-3xl bg-white/5"></div>
+            <div class="aspect-square rounded-3xl bg-white/5"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="konum" class="mx-auto max-w-7xl px-6 py-24 md:px-12">
+        <div class="grid gap-10 lg:grid-cols-2 lg:items-center">
+          <div>
+            <span class="text-sm uppercase tracking-[0.4em] text-gray-400">Konum</span>
+            <h2 class="mt-4 text-4xl font-semibold">Salonumuz nerede?</h2>
+            <p class="mt-4 text-gray-300">Şehrin kalbinde, ulaşımı kolay bir noktada hizmetinizdeyiz. Modern tasarım ve rahat bir ortamla sizi bekliyoruz.</p>
+            <a href="https://maps.google.com/?q=40.768517,30.377180" target="_blank" class="mt-8 inline-flex rounded-full border border-white/20 px-8 py-3 text-sm uppercase tracking-[0.15em] text-white transition hover:bg-white/10">Haritada Gör</a>
+          </div>
+          <iframe src="https://maps.google.com/maps?q=40.768517,30.377180&hl=tr&z=15&output=embed" width="100%" height="100%" class="aspect-[16/10] rounded-3xl" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </section>
+    </main>
+
+    <!-- Sabit Ekran Altı WhatsApp Butonu -->
+    <a href="https://wa.me/905434779100?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" class="fixed bottom-6 right-6 z-50 flex items-center gap-2 rounded-full bg-emerald-500 px-5 py-3 font-medium text-white shadow-lg transition hover:bg-emerald-600 hover:scale-105">
+      <svg class="h-5 w-5 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+
+    <footer class="border-t border-white/10 bg-black/90 px-6 py-10 text-gray-400 md:px-12">
+      <div class="mx-auto flex max-w-7xl flex-col gap-6 md:flex-row md:items-center md:justify-between">
+        <p>©️ 2026 B&S Hair Club. Tüm hakları saklıdır.</p>
+        <div class="flex flex-wrap gap-4 text-sm">
+          <a href="#hero" class="hover:text-white">Ana Sayfa</a>
+          <a href="#hizmetler" class="hover:text-white">Hizmetlerimiz</a>
+          <a href="#instagram" class="hover:text-white">Instagram</a>
+          <a href="#konum" class="hover:text-white">Konum</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const menuToggle = document.getElementById('menuToggle');
+      const closeMenu = document.getElementById('closeMenu');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const sections = document.querySelectorAll('section');
+
+      function openMenu() {
+        mobileMenu.classList.remove('translate-x-full');
+      }
+      function closeMenuFn() {
+        mobileMenu.classList.add('translate-x-full');
+      }
+      menuToggle?.addEventListener('click', openMenu);
+      closeMenu?.addEventListener('click', closeMenuFn);
+
+      function handleScrollAnimation() {
+        sections.forEach((section) => {
+          const top = section.getBoundingClientRect().top;
+          if (top < window.innerHeight - 100) {
+            section.classList.add('show');
+          }
+        });
+      }
+      window.addEventListener('scroll', handleScrollAnimation);
+      window.addEventListener('load', handleScrollAnimation);
+    </script>
+  </body>
+</html>
